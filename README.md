@@ -1,9 +1,10 @@
 <p align="center">
-  <img src="imagenes/cabecera.svg" alt="Easy SimRacing. Your Sim Racing Companion" width="100%">
+  <img src="imagenes/cabecera.svg" alt="Easy SimRacing" width="100%">
 </p>
 
 <p align="center">
-  <b>Instala, prepara y cuida Assetto Corsa por ti.</b><br>
+  <b>Your Sim Racing Companion</b><br>
+  Instala, prepara y cuida Assetto Corsa por ti.<br>
   Para quien acaba de comprar el juego y quiere conducir, no pasarse la tarde viendo tutoriales.
 </p>
 
@@ -21,7 +22,10 @@
   <a href="#preguntas-frecuentes">Preguntas</a>
 </p>
 
-<!-- CAPTURA: inicio -->
+<p align="center">
+  <img src="imagenes/inicio.webp" alt="Pantalla de inicio: un Porsche de carreras iluminado a la izquierda y, a la derecha, siete franjas de colores que son el menú. El texto dice «Todo listo»." width="100%">
+  <br><sub>La pantalla de inicio, con datos de ejemplo. Los colores del menú salen del coche que tengas de fondo.</sub>
+</p>
 
 Assetto Corsa se compra en un minuto. Después descubres que casi todo el mundo juega con Content Manager, que los gráficos dependen de algo llamado CSP, que los coches se bajan de webs distintas y que tu volante necesita su propio programa. Easy SimRacing mira qué tienes en el ordenador, te dice qué falta y lo va poniendo en su sitio contigo.
 
@@ -35,7 +39,10 @@ La primera vez analiza tu PC y busca Steam, Assetto Corsa (en cualquier disco), 
 
 Si algún día algo desaparece o deja de funcionar, la app lo nota y ese paso vuelve a aparecer.
 
-<!-- CAPTURA: preparación -->
+<p align="center">
+  <img src="imagenes/preparacion.webp" alt="Preparación inicial: el circuito de Barcelona dibujado con franjas de colores y la lista de lo que ya está instalado y lo que falta." width="100%">
+  <br><sub>Lo que ya tienes se enciende. Aquí faltan Content Manager, el programa del volante y CSP.</sub>
+</p>
 
 ### Instala los mods que descargas
 
@@ -43,7 +50,16 @@ Descargas un coche o un circuito y se lo das a la app: con un botón, soltándol
 
 Antes de instalar te avisa de lo que falta. Hay mods que necesitan un DLC de pago del juego, y es mejor saberlo antes que encontrarte un coche que no carga.
 
-<!-- CAPTURA: mods -->
+<p align="center">
+  <img src="imagenes/mods-dlc.webp" alt="Un mod antes de instalarlo, con el aviso «Te falta el DLC Porsche Pack II. Sin él no podrás usarlo»." width="100%">
+  <br><sub>Antes de instalar: qué falta, y qué programas del archivo se quedan fuera.</sub>
+</p>
+
+En la sección Mods ves todos tus coches y circuitos con su foto. Desde ahí puedes buscarlos, desactivar los que no uses y desinstalarlos. También te lleva a las tiendas de creadores como Race Sim Studio o VRC y te explica cómo se compra en cada una.
+
+<p align="center">
+  <img src="imagenes/mods.webp" alt="Sección Mods: un Mercedes 300 SL a la izquierda y la lista de coches instalados a la derecha." width="100%">
+</p>
 
 ### Reconoce tu volante
 
@@ -51,19 +67,26 @@ Conectas el volante, los pedales, el cambio o el freno de mano y la app te dice 
 
 Reconoce aparatos de MOZA Racing, Fanatec, Logitech G, Thrustmaster, Simucube, Simagic, Asetek SimSports, Heusinkveld, PXN, Cammus, VRS, Turtle Beach, SimXperience, HORI, OpenFFBoard, Cube Controls y Leo Bodnar. No cambia ningún ajuste del volante: eso lo haces en el programa de su marca.
 
-<!-- CAPTURA: volante -->
+<p align="center">
+  <img src="imagenes/volante.webp" alt="Sección Volante: una base MOZA R5 conectada por USB y MOZA Pit House instalado." width="100%">
+</p>
 
 ### Te explica qué ha fallado
 
-Cuando algo va mal, cuenta qué ha pasado, por qué suele pasar y cómo se arregla, con el botón para hacerlo al lado. Incluye también guías cortas para lo que más se pregunta: instalar un coche, elegir entre Pure y Sol, entender los mods de Patreon o entrar en un servidor.
+Cuando algo va mal, cuenta qué ha pasado, por qué suele pasar y cómo se arregla, con el botón para hacerlo al lado. Encuentra, por ejemplo, un Content Manager que ha desaparecido, un coche metido en una carpeta de más o un disco casi lleno. Si el juego se cerró solo, busca la causa en su registro.
 
-<!-- CAPTURA: diagnóstico -->
+Incluye también guías cortas para lo que más se pregunta: instalar un coche, elegir entre Pure y Sol, entender los mods de Patreon o entrar en un servidor.
+
+<p align="center">
+  <img src="imagenes/diagnostico.webp" alt="Sección Diagnóstico: el aviso «Content Manager ya no está donde estaba», con su explicación y los botones para arreglarlo." width="100%">
+</p>
 
 ### Y además
 
 - **Gráficos según tu PC.** Seis perfiles, desde ordenadores modestos hasta cinematográfico. Te enseña qué va a cambiar y hace una copia antes de tocarlo.
 - **Copias de seguridad** de tus ajustes del juego y de Content Manager, para volver atrás si algo sale mal.
 - **Servidores.** Pegas la dirección y te dice qué coches o qué circuito te faltan. Entrar, entras con Content Manager.
+- **A tu gusto.** Más o menos animaciones, texto más grande, el coche de fondo y sus colores. Si quieres, arranca con Windows y te avisa cuando algo deja de funcionar.
 - **Modo avanzado** para quien quiera ver rutas, versiones y elegir las carpetas a mano.
 
 ## Cómo funciona
@@ -127,7 +150,7 @@ La app comprobará aquí si hay una versión nueva y podrá instalarla por ti. C
 | Reconocimiento de volantes y otros aparatos | En pruebas, falta confirmarlo con más modelos reales |
 | Instalación de mods y aviso de DLC | En pruebas |
 | Perfiles gráficos, copias de seguridad y servidores | En pruebas |
-| Diseño nuevo de toda la app | En curso |
+| Diseño de la app | En pruebas, con cambios todavía |
 | Actualizaciones automáticas | Se activan con la primera versión |
 | Otros simuladores | Más adelante; primero, Assetto Corsa |
 
@@ -154,7 +177,7 @@ Custom Shaders Patch (CSP) es una ampliación que añade luces, mejores reflejos
 <details>
 <summary><b>¿Puedo quitar un mod si no me gusta?</b></summary>
 <br>
-Sí. Al quitarlo, la app recupera los archivos que había antes. Los coches y circuitos que elimines van primero a una papelera propia, de donde puedes recuperarlos.
+Sí. Al quitarlo, la app recupera los archivos que había antes. Los coches y circuitos que elimines van primero a una papelera propia, de donde puedes recuperarlos. No se vacía sola salvo que lo actives en Ajustes.
 </details>
 
 <details>
@@ -177,4 +200,4 @@ El código fuente no es público. En este repositorio solo se publican la app ya
 
 <sub>Easy SimRacing es un proyecto independiente. No está afiliado a KUNOS Simulazioni, a Content Manager ni a ninguna de las marcas, webs y creadores que se mencionan. Sus nombres y logotipos pertenecen a sus dueños.</sub>
 
-<sub>Las capturas usan datos de ejemplo. Las fotos de coches son de sus autores, con licencia CC BY 2.0: <a href="imagenes/CREDITOS.md">ver créditos</a>. El trazado del circuito está dibujado a partir de una imagen de satélite de Copernicus Sentinel-2.</sub>
+<sub>Las capturas son de la versión en desarrollo y usan datos de ejemplo. Las fotos de coches son de sus autores, con licencia CC BY 2.0: <a href="imagenes/CREDITOS.md">ver créditos</a>. El trazado del circuito está dibujado a partir de una imagen de satélite de Copernicus Sentinel-2. Letra: Saira, con licencia SIL OFL 1.1.</sub>
