@@ -28,7 +28,7 @@
 </p>
 
 > [!IMPORTANT]
-> **Easy SimRacing está en desarrollo y todavía no se puede descargar.** Lo que ves aquí ya está programado, pero aún no se ha probado con el juego ni con un volante de verdad. [Aquí puedes ver qué está hecho y qué falta](#cómo-va-el-desarrollo).
+> **Easy SimRacing está en desarrollo y todavía no se puede descargar.** Lo que ves aquí ya está programado y hemos empezado a probarlo con el juego. Quedan fallos por corregir y partes sin comprobar, como los volantes de verdad. [Aquí puedes ver qué está hecho y qué falta](#cómo-va-el-desarrollo).
 
 Easy SimRacing es la app desde la que juegas a Assetto Corsa. También se ocupa de lo que hay alrededor: los mods, los ajustes del juego, los controles, los servidores y tus tiempos. No necesitas instalar ningún otro gestor.
 
@@ -41,15 +41,25 @@ Eliges coche, circuito, hora, clima y ayudas, y pulsas **Salir a pista**. Hay oc
 Al terminar ves en qué puesto has quedado y cómo ha ido cada vuelta.
 
 <p align="center">
-  <img src="imagenes/resultado.webp" alt="Resultado de una carrera: tercer puesto de doce, la clasificación completa y una gráfica con el tiempo de cada vuelta." width="100%">
+  <img src="imagenes/resultado.webp" alt="Resultado de una carrera: tercer puesto de diez con medalla de bronce, la clasificación completa y una gráfica con el tiempo de cada vuelta." width="100%">
+</p>
+
+### Te da algo que ganar
+
+Están la campaña y los desafíos del juego, con sus medallas y lo que pide cada prueba. También puedes montar tus propios campeonatos: eliges los circuitos, los rivales y los puntos, y la app lleva la clasificación general.
+
+<p align="center">
+  <img src="imagenes/campana.webp" alt="Pantalla de campaña: las pruebas de una serie, el coche y el circuito de la elegida y lo que hay que hacer para cada medalla." width="100%">
 </p>
 
 ### Encuentra servidores
 
 La lista enseña cuánta gente hay, el ping y qué coches usa cada servidor. Puedes dejar solo los que tienen sitio, los que no piden contraseña o aquellos para los que ya tienes el coche y el circuito.
 
+Antes de entrar te dice qué te falta. Si el servidor da el enlace para descargarlo, la app lo baja y lo instala cuando tú lo aceptas. Si no lo da, también te lo dice.
+
 <p align="center">
-  <img src="imagenes/en-linea.webp" alt="Lista de servidores con sus pilotos y su ping, y a la derecha el circuito y el coche del servidor elegido." width="100%">
+  <img src="imagenes/en-linea.webp" alt="Lista de servidores con sus pilotos y su ping. A la derecha, el servidor elegido, el circuito y el coche que faltan y el botón «Descargar e instalar»." width="100%">
 </p>
 
 ### Guarda tus tiempos y tus repeticiones
@@ -68,7 +78,7 @@ Las repeticiones y las capturas también están en la app. Puedes ver una repeti
 
 ### Ordena tus coches, circuitos y mods
 
-Cada coche y cada circuito tiene su ficha, con sus datos y sus pinturas. De entrada salen solo los que has instalado tú; los que vienen con el juego están a un botón.
+Cada coche y cada circuito tiene su ficha, con sus datos y sus pinturas. De entrada salen solo los que has instalado tú; los que vienen con el juego están a un botón. Las aplicaciones, los filtros, los climas, los showrooms y los pilotos tienen su propia página.
 
 <p align="center">
   <img src="imagenes/coches.webp" alt="Ficha de un coche con sus pinturas, su curva de potencia y sus datos." width="100%">
@@ -81,7 +91,7 @@ Para instalar un mod, suelta en la ventana el archivo que has descargado, sin de
 Para asignar un pedal, lo pisas. Para asignar un botón, lo pulsas. Después puedes calibrar los pedales y guardar varias configuraciones, por ejemplo una para cada tipo de coche.
 
 <p align="center">
-  <img src="imagenes/pedales.webp" alt="Pantalla de controles con el volante, los pedales asignados y la calibración del freno abierta." width="100%">
+  <img src="imagenes/controles.webp" alt="Pantalla de controles con el volante, los pedales y los botones asignados." width="100%">
 </p>
 
 La app reconoce aparatos de MOZA Racing, Fanatec, Logitech G, Thrustmaster, Simucube, Simagic, Asetek SimSports, Heusinkveld, PXN, Cammus, VRS, Turtle Beach, SimXperience, HORI, OpenFFBoard, Cube Controls y Leo Bodnar. Te dice si falta el programa oficial de la marca y te lleva a su web. Los ajustes propios de cada aparato se cambian en ese programa.
@@ -90,8 +100,8 @@ La app reconoce aparatos de MOZA Racing, Fanatec, Logitech G, Thrustmaster, Simu
 
 Al abrirse comprueba que estén Steam y Assetto Corsa. Si falta algo o algo se ha roto, te explica qué ha pasado y cómo se arregla. Desde ahí también se instalan tres mejoras gráficas opcionales:
 
-- **CSP** se descarga de la web de su autor y se instala.
-- **Pure** y **Sol** los compras o los descargas tú en su web, y la app los instala y los activa.
+- **CSP** se descarga de la web de su autor y se instala. Sus opciones se cambian desde la app.
+- **Pure** y **Sol** los compras o los descargas tú en su web. La app los instala, y puedes elegir cuál usa el juego y ajustar el cielo.
 
 ### Y además
 
@@ -104,18 +114,16 @@ Al abrirse comprueba que estén Steam y Assetto Corsa. Si falta algo o algo se h
 
 | Parte | Estado |
 |---|---|
-| Carrera rápida, resultados y tiempos | Hecho, sin probar con el juego real |
-| Lista de servidores | Hecho, sin probar con el servicio real |
-| Repeticiones y capturas | Hecho, sin probar con el juego real |
-| Coches, circuitos y mods | Hecho, sin probar con el juego real |
-| Ajustes del juego | Hecho, sin probar con el juego real |
+| Carrera rápida, resultados y tiempos | Hecho, en pruebas |
+| Campaña, campeonatos y desafíos | Hecho, en pruebas |
+| Servidores, y descargar lo que te falta | Hecho, en pruebas |
+| Repeticiones y capturas | Hecho, en pruebas |
+| Coches, circuitos, aplicaciones y mods | Hecho, en pruebas |
+| Ajustes del juego y de CSP | Hecho, en pruebas |
+| CSP, Pure y Sol | Hecho, en pruebas |
 | Volante, pedales y botones | Hecho, sin probar con aparatos reales |
-| Revisión del PC, CSP, Pure y Sol | Hecho, sin probar en una instalación real |
-| Aplicaciones, filtros, climas, showrooms y pilotos | Falta |
-| Campaña, campeonatos y desafíos | Falta |
 | Carreras programadas de RSR y SRS | Falta |
 | Crear tu propio servidor | Falta |
-| Ajustes de CSP | Falta |
 | Actualizaciones automáticas | Se activan con la primera versión |
 | Otros simuladores | Más adelante; primero, Assetto Corsa |
 
@@ -161,6 +169,7 @@ La app comprobará aquí si hay una versión nueva y podrá instalarla por ti. C
 - **Tus tiempos, tus carreras y lo que detecta en tu PC se quedan en tu PC.**
 - **La lista oficial de servidores necesita tu número de cuenta de Steam.** Lo exige el servicio del juego, y viaja sin cifrar porque no admite otra cosa. Es un número público y no da acceso a tu cuenta. La app te lo dice en esa misma pantalla.
 - **No abre los programas que vienen dentro de un mod.** Si un coche o un circuito los trae, ni siquiera los copia. Y si un mod lleva código que cargará el juego, te avisa antes de instalarlo.
+- **Lo que descargas de un servidor lo reparte ese servidor.** Nosotros no lo hemos revisado, y la app te lo recuerda antes de bajarlo.
 - **No reparte mods ni se salta pagos.** Los de pago los compras en la web de su creador y la app los instala.
 
 ## Preguntas frecuentes
