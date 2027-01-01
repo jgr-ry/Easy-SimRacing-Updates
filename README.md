@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="#descargar"><img src="imagenes/etiqueta-version.svg" alt="Versión 0.1.0 en preparación"></a>
+  <a href="#descargar"><img src="imagenes/etiqueta-version.svg" alt="Versión 0.1.0, beta"></a>
   <a href="#qué-necesitas"><img src="imagenes/etiqueta-windows.svg" alt="Windows 10 y 11"></a>
   <img src="imagenes/etiqueta-gratis.svg" alt="La beta es gratis">
 </p>
@@ -28,7 +28,7 @@
 </p>
 
 > [!IMPORTANT]
-> **Easy SimRacing está en desarrollo y todavía no se puede descargar.** Lo que ves aquí ya está programado y hemos empezado a probarlo con el juego. Quedan fallos por corregir y partes sin comprobar, como los volantes de verdad. [Aquí puedes ver qué está hecho y qué falta](#cómo-va-el-desarrollo).
+> **Ya puedes [descargar la beta](#descargar).** Es la primera versión pública: quedan fallos por corregir y partes sin comprobar, como algunos volantes. [Aquí puedes ver cómo va cada cosa](#cómo-va-el-desarrollo), y si algo falla, [cuéntanoslo](https://github.com/jgr-ry/Easy-SimRacing-Updates/issues).
 
 Easy SimRacing es la app desde la que juegas a Assetto Corsa. También se ocupa de lo que hay alrededor: los mods, los ajustes del juego, los controles, los servidores y tus tiempos. No necesitas instalar ningún otro gestor.
 
@@ -122,17 +122,18 @@ Al abrirse comprueba que estén Steam y Assetto Corsa. Si falta algo o algo se h
 | Ajustes del juego y de CSP | Hecho, en pruebas |
 | CSP, Pure y Sol | Hecho, en pruebas |
 | Volante, pedales y botones | Hecho, sin probar con aparatos reales |
-| Carreras programadas de RSR y SRS | Falta |
-| Crear tu propio servidor | Falta |
-| Actualizaciones automáticas | Se activan con la primera versión |
+| Carreras programadas de RSR y SRS | Hecho, sin confirmar que esas webs sigan en marcha |
+| Crear tu propio servidor | Hecho, en pruebas |
+| Actualizaciones automáticas | Hecho |
 | Otros simuladores | Más adelante; primero, Assetto Corsa |
 
 ## Descargar
 
-> [!NOTE]
-> **Todavía no hay ninguna versión para descargar.** La primera, la 0.1.0, será una beta gratuita y aparecerá en [Releases](https://github.com/jgr-ry/Easy-SimRacing-Updates/releases). Para que GitHub te avise, pulsa **Watch › Custom › Releases** arriba en esta página.
+**[Descargar la última versión](https://github.com/jgr-ry/Easy-SimRacing-Updates/releases/latest)**
 
-Cuando salga, descárgala solo desde este repositorio: es el único sitio donde publicaremos la app.
+En esa página, pulsa el archivo que empieza por `Easy-SimRacing` y acaba en `.exe`, y ábrelo cuando se descargue. El otro, `latest.json`, lo usa la app para saber si hay una versión nueva: no lo necesitas.
+
+Descárgala solo desde este repositorio: es el único sitio donde publicamos la app.
 
 ### Qué necesitas
 
@@ -162,7 +163,7 @@ En algunos ordenadores con Windows 11 está activado el **Control Inteligente de
 
 ### Actualizaciones
 
-La app comprobará aquí si hay una versión nueva y podrá instalarla por ti. Cada actualización irá firmada con una clave propia, y la app rechazará cualquier archivo que no la lleve.
+La app mira aquí si hay una versión nueva. Si la hay, te lo dice arriba, te enseña qué trae y la instala cuando tú quieras. Tus ajustes y tus mods se quedan como están. Cada actualización va firmada con una clave propia, y la app rechaza cualquier archivo que no la lleve.
 
 ## Tus datos y tu seguridad
 
