@@ -224,7 +224,7 @@ El código fuente no es público. En este repositorio solo se publican la app ya
 
 Parte de Easy SimRacing es una traducción a Rust de código de [actools](https://github.com/gro-ove/actools), el proyecto abierto del que sale Content Manager. Copyright © AcClub, 2015-2026, con licencia [Ms-PL](https://github.com/gro-ove/actools/blob/master/LICENSE.txt). Gracias a sus autores por publicarlo.
 
-La letra es [Saira](https://github.com/Omnibus-Type/Saira), con licencia SIL OFL 1.1. Los coches y circuitos de las capturas son dibujos propios. El trazado de Barcelona está dibujado a partir de una imagen de satélite: contiene datos modificados de Copernicus Sentinel.
+La letra es [Saira](https://github.com/Omnibus-Type/Saira), con licencia SIL OFL 1.1. Los coches y circuitos de las capturas son dibujos propios. El trazado de Barcelona está dibujado a partir de una imagen de satélite: contiene datos modificados de Copernicus Sentinel. Los de los dibujos que salen en Discord parten de [f1-circuits](https://github.com/bacinger/f1-circuits), de Tomislav Bacinger, con licencia [MIT](imagenes/discord/LICENCIA-circuitos.md).
 
 ---
 
